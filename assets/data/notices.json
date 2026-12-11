@@ -1,0 +1,124 @@
+{
+  "notices": [
+    {
+      "id": "n_001",
+      "category": "classes",
+      "title_en": "Class rescheduled",
+      "title_bn": "ক্লাসের সময় পরিবর্তন",
+      "body_en": "Tomorrow's Math class moves from 4 PM to 5 PM.",
+      "body_bn": "আগামীকালের গণিত ক্লাস বিকাল ৪টার বদলে ৫টায় হবে।",
+      "published_at": "09:45:00",
+      "is_read": false
+    },
+    {
+      "id": "n_002",
+      "category": "general",
+      "title_en": "Holiday notice",
+      "title_bn": "ছুটির বিজ্ঞপ্তি",
+      "body_en": "Classes will be off on Monday for the national holiday.",
+      "body_bn": "জাতীয় ছুটির কারণে সোমবার ক্লাস বন্ধ থাকবে।",
+      "published_at": "11:59:59",
+      "is_read": true
+    },
+    {
+      "id": "n_003",
+      "category": "exams",
+      "title_en": "Exam reminder",
+      "title_bn": "পরীক্ষার অনুস্মারক",
+      "body_en": "Model Test 2 starts tomorrow at 10 AM. Be ready 10 minutes early.",
+      "body_bn": "মডেল টেস্ট ২ আগামীকাল সকাল ১০টায় শুরু হবে। ১০ মিনিট আগে প্রস্তুত থাকুন।",
+      "published_at": "16:00:01",
+      "is_read": false
+    },
+    {
+      "id": "n_004",
+      "category": "general",
+      "title_en": "App update available",
+      "title_bn": "অ্যাপের নতুন সংস্করণ এসেছে",
+      "body_en": "Update the app to get the latest fixes and features.",
+      "body_bn": "সর্বশেষ ফিক্স ও ফিচার পেতে অ্যাপ আপডেট করুন।",
+      "published_at": "17:30:00",
+      "is_read": true
+    },
+    {
+      "id": "n_005",
+      "category": "classes",
+      "title_en": "Live class recording available",
+      "title_bn": "লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে",
+      "body_en": "Yesterday's English class recording is now available.",
+      "body_bn": "গতকালের ইংরেজি ক্লাসের রেকর্ডিং এখন পাওয়া যাচ্ছে।",
+      "published_at": "19:00:00",
+      "is_read": true
+    },
+    {
+      "id": "n_006",
+      "category": "exams",
+      "title_en": "Exam routine published",
+      "title_bn": "পরীক্ষার রুটিন প্রকাশিত",
+      "body_en": "The mid-term exam routine is now on the notice board. Check your seat plan before Sunday.",
+      "body_bn": "মধ্যবর্তী পরীক্ষার রুটিন এখন নোটিশ বোর্ডে আছে। রবিবারের আগে আপনার আসন বিন্যাস দেখে নিন।",
+      "published_at": "08:15:00",
+      "is_read": false
+    },
+    {
+      "id": "n_007",
+      "category": "general",
+      "title_en": "Library hours extended",
+      "title_bn": "লাইব্রেরির সময় বাড়ানো হয়েছে",
+      "body_en": "The library will stay open until 8 PM during exam week.",
+      "body_bn": "পরীক্ষার সপ্তাহে লাইব্রেরি রাত ৮টা পর্যন্ত খোলা থাকবে।",
+      "published_at": "10:30:00",
+      "is_read": false
+    },
+    {
+      "id": "n_008",
+      "category": "classes",
+      "title_en": "Lab session moved",
+      "title_bn": "ল্যাব সেশনের কক্ষ পরিবর্তন",
+      "body_en": "Thursday's Physics lab moves to Room 204.",
+      "body_bn": "বৃহস্পতিবারের পদার্থবিজ্ঞান ল্যাব ২০৪ নম্বর কক্ষে হবে।",
+      "published_at": "12:20:00",
+      "is_read": true
+    },
+    {
+      "id": "n_009",
+      "category": "exams",
+      "title_en": "Results published",
+      "title_bn": "ফলাফল প্রকাশিত",
+      "body_en": "Model Test 1 results are available. Ask your class teacher to see your answer script.",
+      "body_bn": "মডেল টেস্ট ১-এর ফলাফল প্রকাশিত হয়েছে। খাতা দেখতে শ্রেণি শিক্ষকের সাথে যোগাযোগ করুন।",
+      "published_at": "13:05:30",
+      "is_read": false
+    },
+    {
+      "id": "n_010",
+      "category": "general",
+      "title_en": "Sports day registration",
+      "title_bn": "ক্রীড়া দিবসের নিবন্ধন",
+      "body_en": "Register for sports day events with your house captain by Wednesday.",
+      "body_bn": "বুধবারের মধ্যে হাউস ক্যাপ্টেনের কাছে ক্রীড়া দিবসের ইভেন্টে নাম নিবন্ধন করুন।",
+      "published_at": "14:40:00",
+      "is_read": true
+    },
+    {
+      "id": "n_011",
+      "category": "classes",
+      "title_en": "Extra Chemistry class",
+      "title_bn": "রসায়নের অতিরিক্ত ক্লাস",
+      "body_en": "An extra Chemistry class will be held on Saturday at 11 AM.",
+      "body_bn": "শনিবার সকাল ১১টায় রসায়নের একটি অতিরিক্ত ক্লাস হবে।",
+      "published_at": "15:10:00",
+      "is_read": false
+    },
+    {
+      "id": "n_012",
+      "category": "general",
+      "title_en": "Fee payment reminder",
+      "title_bn": "বেতন পরিশোধের অনুস্মারক",
+      "body_en": "Please pay this month's tuition fee by the 15th to avoid a late fee.",
+      "body_bn": "বিলম্ব ফি এড়াতে ১৫ তারিখের মধ্যে এই মাসের বেতন পরিশোধ করুন।",
+      "published_at": "18:25:00",
+      "is_read": true
+    }
+  ]
+}
