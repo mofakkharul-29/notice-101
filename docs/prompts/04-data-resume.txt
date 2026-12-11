@@ -1,0 +1,9 @@
+Continue implementation now; prior SDK attempts were blocked by an overly narrow shell allowlist, which parent has corrected. Use the absolute SDK or inherited PATH. Bash tool is now allowed for the scoped build commands; still never commit/push/merge or change global state. Parent has observed Flutter 3.50.3 stable and Dart 3.14.3. Do not return a plan: implement, execute tests, finish your owned files.
+
+The five supplied fixtures (preserve exact IDs, English fields, category, time, read status; normalize broken PDF Bangla typography to correct Bangla):
+n_001 classes, Class rescheduled, Tomorrow's Math class moves from 4 PM to 5 PM., 09:45:00, false. Bangla title ক্লাসের সময় পরিবর্তন; body আগামীকালের গণিত ক্লাস বিকাল ৪টার বদলে ৫টায় হবে।
+n_002 general, Holiday notice, Classes will be off on Monday for the national holiday., 11:59:59, true. Bangla title ছুটির বিজ্ঞপ্তি; body জাতীয় ছুটির কারণে সোমবার ক্লাস বন্ধ থাকবে।
+n_003 exams, Exam reminder, Model Test 2 starts tomorrow at 10 AM. Be ready 10 minutes early., 16:00:01, false. Bangla title পরীক্ষার অনুস্মারক; body মডেল টেস্ট ২ আগামীকাল সকাল ১০টায় শুরু হবে। ১০ মিনিট আগে প্রস্তুত থাকুন।
+n_004 general, App update available, Update the app to get the latest fixes and features., 17:30:00, true. Bangla title অ্যাপের নতুন সংস্করণ এসেছে; body সর্বশেষ ফিক্স ও ফিচার পেতে অ্যাপ আপডেট করুন।
+n_005 classes, Live class recording available, Yesterday's English class recording is now available., 19:00:00, true. Bangla title লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে; body গতকালের ইংরেজি ক্লাসের রেকর্ডিং এখন পাওয়া যাচ্ছে।
+Add seven plausible bilingual fictional notices. Use installed Android SDK 36 and JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk-17.jdk/Contents/Home for local build if needed, without global config changes. Do not accept new licenses. Keep pubspec asset directories created even if UI worker will supply actual fonts/translations.
