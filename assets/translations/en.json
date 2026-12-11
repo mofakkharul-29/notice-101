@@ -1,0 +1,102 @@
+{
+  "app": {
+    "title": "Notice board",
+    "subtitle_unread": "{count} unread",
+    "subtitle_caught_up": "You're all caught up",
+    "subtitle_loading": "Getting the latest notices",
+    "subtitle_not_loaded": "No notices loaded yet",
+    "subtitle_not_loaded_offline": "Offline · no notices loaded yet",
+    "saving": "Saving…"
+  },
+  "actions": {
+    "preferences": "Preferences",
+    "debug": "Mock controls",
+    "mark_all_read": "Mark all read",
+    "retry": "Retry",
+    "try_again": "Try again",
+    "refresh": "Check again",
+    "show_all": "Show all notices",
+    "done": "Done"
+  },
+  "filter": {
+    "label": "Show notices",
+    "all": "All",
+    "unread": "Unread",
+    "unread_semantics": "Unread, {count} unread notices"
+  },
+  "notice": {
+    "new": "New",
+    "unread": "Unread",
+    "read": "Read",
+    "status_read": "Marked as read",
+    "status_saving": "Saving…",
+    "status_unsaved": "Not saved yet. Still unread.",
+    "hint_expand": "Opens the full notice and marks it as read",
+    "hint_expand_read": "Opens the full notice",
+    "hint_collapse": "Collapses the notice",
+    "published": "Published {time}"
+  },
+  "category": {
+    "classes": "Classes",
+    "academic": "Academic",
+    "exam": "Exam",
+    "event": "Event",
+    "library": "Library",
+    "fees": "Fees",
+    "sports": "Sports",
+    "holiday": "Holiday",
+    "administration": "Administration",
+    "scholarship": "Scholarship",
+    "health": "Health",
+    "transport": "Transport",
+    "club": "Clubs",
+    "general": "General"
+  },
+  "loading": {
+    "semantics": "Loading notices"
+  },
+  "empty": {
+    "title": "No notices yet",
+    "body": "New notices from your school will appear here. Pull down or check again any time."
+  },
+  "caught_up": {
+    "title": "You're all caught up",
+    "body": "There are no unread notices right now. Earlier notices are still under All."
+  },
+  "error": {
+    "offline_title": "You're offline",
+    "offline_body": "We couldn't reach the notice board. Check your connection, then try again.",
+    "load_title": "Notices didn't load",
+    "load_body": "Something went wrong while loading notices. Nothing is lost, so please try again.",
+    "refresh_offline": "You're offline. Showing the notices you already have.",
+    "refresh_failed": "Couldn't refresh. Showing the notices you already have."
+  },
+  "save_error": {
+    "offline": "You're offline, so that wasn't saved. We've put it back as it was.",
+    "failed": "That change didn't save. We've put it back as it was."
+  },
+  "preferences": {
+    "title": "Preferences",
+    "language": "Language",
+    "theme": "Appearance",
+    "theme_system": "System",
+    "theme_light": "Light",
+    "theme_dark": "Dark",
+    "english": "English",
+    "bangla": "বাংলা"
+  },
+  "debug": {
+    "title": "Mock controls",
+    "badge": "Testing only",
+    "description": "These switches change the local mock data source on this phone. Nothing is sent to a real server.",
+    "fail_next_load": "Fail next load",
+    "fail_next_load_body": "The next load or refresh fails once.",
+    "fail_next_save": "Fail next save",
+    "fail_next_save_body": "The next read save fails once and rolls back.",
+    "armed": "Armed. Applies once to the next request.",
+    "empty_response": "Empty response",
+    "empty_response_body": "Loads return no notices.",
+    "reset": "Reset mock data",
+    "reset_body": "Restore the original sample notices and reload."
+  }
+}
